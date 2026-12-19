@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "spear_mace_combo_v2",
+  "version": "${version}",
+  "name": "Spear Mace Combo V2",
+  "description": "Nach einem Speer-Treffer auf Spieler oder Mob automatisch auf den Mace wechseln und 1 Sekunde lang genau 12 Mal zuschlagen.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["de.spearmace.v2.SpearMaceComboV2"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
